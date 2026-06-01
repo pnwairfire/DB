@@ -22,7 +22,7 @@ CREATE TABLE [dbo].[tblCPR_Zooplankton](
 	[fieldNumber] [nvarchar](50) NULL,
 	[modified] [nvarchar](500) NULL,
 	[taxonRemarks] [nvarchar](500) NULL
-) ON [FG2]
+) ON [PRIMARY]
 GO
 
 
@@ -41,7 +41,7 @@ CREATE NONCLUSTERED INDEX [IX_tblCPR_Zooplankton_time_lat_lon_taxonID] ON [dbo].
 	[lat] ASC,
 	[lon] ASC,
 	[taxonID]
-)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [FG2]
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
 GO
 
 

@@ -14,7 +14,7 @@ CREATE TABLE [dbo].[tblCruise_Temperature](
 	[lon] [float] NOT NULL,
 	[depth] [float] NOT NULL,
 	[temperature] [float] NULL
-) ON [FG1]
+) ON [PRIMARY]
 GO
 
 ALTER TABLE [dbo].[tblCruise_Temperature]  WITH CHECK ADD  CONSTRAINT [FK_tblCruise_Temperature_tblCruise] FOREIGN KEY([Cruise_ID])
@@ -33,7 +33,7 @@ CREATE NONCLUSTERED INDEX [IX_tblCruise_Temperature_Cruise_ID] ON [dbo].[tblCrui
 	[Cruise_ID] ASC
 )
 WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON)
-ON [FG1]
+ON [PRIMARY]
 GO
 
 
@@ -46,5 +46,5 @@ CREATE UNIQUE NONCLUSTERED INDEX [IX_tblCruise_Temperature_SpaceTime] ON [dbo].[
 )
 INCLUDE ([Cruise_ID], [temperature])
 WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON)
-ON [FG1]
+ON [PRIMARY]
 GO

@@ -36,7 +36,7 @@ CREATE TABLE [dbo].[tblHOT_BATS_Prochlorococcus_Abundance](
   [Pro_total_ecotype_abundance] [float] NULL,
   [Pro_total_ecotype_abundance_quality[float] NULL
 
-) ON [FG2]
+) ON [PRIMARY]
 GO
 
 -- indices
@@ -49,5 +49,5 @@ CREATE  UNIQUE NONCLUSTERED INDEX [IX_tblHOT_BATS_Prochlorococcus_Abundance_time
 	[lat] ASC,
 	[lon] ASC,
 	[depth]
-)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [FG2]
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
 GO

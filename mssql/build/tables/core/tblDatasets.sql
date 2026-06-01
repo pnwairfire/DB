@@ -21,6 +21,9 @@ CREATE TABLE [dbo].[tblDatasets](
 	[Acknowledgement] [nvarchar](max) NULL,
 	[Doc_URL] [nvarchar](max) NULL,
 	[Icon_URL] [nvarchar](max) NULL,
+	[Dataset_Release_Date] [nvarchar](100) NULL,
+	[Dataset_History] [nvarchar](max) NULL,
+	[Dataset_Version] [nvarchar](50) NULL,
  CONSTRAINT [PK_tblDatasets] PRIMARY KEY CLUSTERED
 (
 	[ID] ASC

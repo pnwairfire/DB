@@ -30,6 +30,8 @@ CREATE TABLE [dbo].[tblVariables](
 	[Study_Domain_ID] [int] NOT NULL,
 	[Keywords] [nvarchar](500) NULL,
 	[Comment] [nvarchar](max) NULL,
+	[Visualize] [int] NULL,
+	[Has_Depth] [bit] NULL,
  CONSTRAINT [PK_tblVariables] PRIMARY KEY CLUSTERED 
 (
 	[ID] ASC

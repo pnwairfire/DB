@@ -16,7 +16,6 @@ RETURN (
        FROM tblVariables 
        JOIN tblDatasets 
        ON tblDatasets.id=tblVariables.Dataset_ID
-       ORDER BY Dataset_ID
        )
 
 GO

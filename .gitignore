@@ -3,3 +3,5 @@
 /mssql/permission
 /mssql/user
 /mssql/.env
+
+/data

@@ -37,7 +37,7 @@
                   [size_calibration_flag]          [int]      NULL
 
 
-    ) ON [FG3]
+    ) ON [PRIMARY]
     USE [Opedia]
 
 
@@ -47,4 +47,4 @@
     	[lat] ASC,
     	[lon] ASC,
     	[depth]
-    )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [FG3]
+    )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]

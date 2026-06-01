@@ -30,7 +30,7 @@ CREATE TABLE [dbo].[tblBATS_Zooplankton_Biomass](
 	[total_dry_weight_volume_all_size_fractions_ratio_200m_depth] [float] NULL,
 	[Cruise_ID] [varchar](20) NULL
 
-) ON [FG2]
+) ON [PRIMARY]
 GO
 
 -- indices
@@ -43,5 +43,5 @@ CREATE  NONCLUSTERED INDEX [IX_tblBATS_Zooplankton_Biomass_time_lat_lon_depth] O
 	[lat] ASC,
 	[lon] ASC,
 	[depth]
-)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [FG2]
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
 GO

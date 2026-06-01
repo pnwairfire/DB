@@ -10,7 +10,7 @@ GO
 
 
 
-ALTER PROC [dbo].[uspAggregate] @tableName NVARCHAR(MAX), @field NVARCHAR(MAX), 
+CREATE OR ALTER PROC [dbo].[uspAggregate] @tableName NVARCHAR(MAX), @field NVARCHAR(MAX), 
 								 @period NVARCHAR(MAX), @periodVal NVARCHAR(MAX),	
 								 @lat1 NVARCHAR(MAX), @lat2 NVARCHAR(MAX), 
 								 @lon1 NVARCHAR(MAX), @lon2 NVARCHAR(MAX), 

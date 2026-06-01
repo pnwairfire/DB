@@ -247,4 +247,4 @@ CREATE TABLE dbo.tblGeotraces_Precipitation (
 
 
 )
-ON [FG4]
+ON [PRIMARY]

@@ -9,7 +9,7 @@ GO
 
 
 
-ALTER PROC [dbo].[uspTimeSeries] @tableName NVARCHAR(MAX), @field NVARCHAR(MAX), 
+CREATE OR ALTER PROC [dbo].[uspTimeSeries] @tableName NVARCHAR(MAX), @field NVARCHAR(MAX), 
 								 @dt1 NVARCHAR(MAX), @dt2 NVARCHAR(MAX), 
 								 @lat1 NVARCHAR(MAX), @lat2 NVARCHAR(MAX), 
 								 @lon1 NVARCHAR(MAX), @lon2 NVARCHAR(MAX), 

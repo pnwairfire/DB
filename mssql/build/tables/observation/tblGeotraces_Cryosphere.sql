@@ -64,4 +64,4 @@ CREATE TABLE dbo.tblGeotraces_Cryosphere (
 [Mn_D_CONC_MELTPOND_PUMP_qc] [float] NULL,
 [Mn_D_CONC_MELTPOND_PUMP_err] [float] NULL
 )
-ON [FG4]
+ON [PRIMARY]

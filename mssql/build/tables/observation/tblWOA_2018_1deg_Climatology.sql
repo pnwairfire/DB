@@ -85,7 +85,7 @@ CREATE TABLE [dbo].[tblWOA_2018_1deg_Climatology](
 [t_oa_clim] [float] NULL, 
 [t_sd_clim] [float] NULL, 
 [t_se_clim] [float] NULL
-) ON [FG4]
+) ON [PRIMARY]
 GO
 
 
@@ -98,5 +98,5 @@ CREATE UNIQUE CLUSTERED INDEX [IX_tblWOA_2018_1deg_Climatology_month_lat_lon_dep
 )
 
 	WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) 
-	ON [FG4]
+	ON [PRIMARY]
 GO
