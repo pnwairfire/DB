@@ -14,7 +14,7 @@ CREATE TABLE [dbo].[tblCruise_Salinity](
 	[lon] [float] NOT NULL,
 	[depth] [float] NOT NULL,
 	[salinity] [float] NULL
-) ON [FG1]
+) ON [PRIMARY]
 GO
 
 ALTER TABLE [dbo].[tblCruise_Salinity]  WITH CHECK ADD  CONSTRAINT [FK_tblCruise_Salinity_tblCruise] FOREIGN KEY([Cruise_ID])
@@ -35,7 +35,7 @@ CREATE NONCLUSTERED INDEX [IX_tblCruise_Salinity_Cruise_ID] ON [dbo].[tblCruise_
 	[Cruise_ID] ASC
 )
 WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON)
-ON [FG1]
+ON [PRIMARY]
 GO
 
 
@@ -48,5 +48,5 @@ CREATE UNIQUE NONCLUSTERED INDEX [IX_tblCruise_Salinity_SpaceTime] ON [dbo].[tbl
 )
 INCLUDE ([Cruise_ID], [salinity])
 WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON)
-ON [FG1]
+ON [PRIMARY]
 GO

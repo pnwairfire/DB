@@ -18,7 +18,7 @@ CREATE TABLE [dbo].[tblDarwin_Phytoplankton](
 	[mixotrophic_dinoflagellate] [float] NULL,
 	[picoeukaryote] [float] NULL,
 	[picoprokaryote] [float] NULL
-) ON [FG1]
+) ON [PRIMARY]
 GO
 
 
@@ -49,7 +49,7 @@ INCLUDE (
 	[picoeukaryote],
 	[picoprokaryote]) 
 	WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) 
-	ON [FG2]
+	ON [PRIMARY]
 GO
 
 

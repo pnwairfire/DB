@@ -1594,4 +1594,4 @@ CSet xml column_set for all_sparse_columns,
 [Cu_CELL_CONC_BOTTLE_qc] [float] SPARSE, 
 [Zn_CELL_CONC_BOTTLE] [float] SPARSE, 
 [Zn_CELL_CONC_BOTTLE_qc] [float] SPARSE)
-ON [FG4]
+ON [PRIMARY]

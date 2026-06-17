@@ -21,7 +21,7 @@ CREATE TABLE [dbo].[tblAltimetry_REP_Signal](
 	[month] [tinyint] NULL,
 	[week] [tinyint] NULL,
 	[dayofyear] [smallint] NULL
-) ON [FG4]
+) ON [PRIMARY]
 GO
 
 CREATE UNIQUE CLUSTERED INDEX [IX_tblAltimetry_REP_Signal_time_lat_lon] ON [dbo].[tblAltimetry_REP_Signal]
@@ -29,7 +29,7 @@ CREATE UNIQUE CLUSTERED INDEX [IX_tblAltimetry_REP_Signal_time_lat_lon] ON [dbo]
 	[time] ASC,
 	[lat] ASC,
 	[lon] ASC
-) WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [FG4]
+) WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
 GO
 
 
@@ -41,7 +41,7 @@ CREATE NONCLUSTERED INDEX [IX_tblAltimetry_REP_Signal_dayofyear_lat_lon] ON [dbo
 )
 INCLUDE([sla],[ugosa],[vgosa],[adt],[ugos],[vgos]) 
 WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) 
-ON [FG4]
+ON [PRIMARY]
 
 
 CREATE NONCLUSTERED INDEX [IX_tblAltimetry_REP_Signal_week_lat_lon] ON [dbo].[tblAltimetry_REP_Signal]
@@ -52,7 +52,7 @@ CREATE NONCLUSTERED INDEX [IX_tblAltimetry_REP_Signal_week_lat_lon] ON [dbo].[tb
 )
 INCLUDE([sla],[ugosa],[vgosa],[adt],[ugos],[vgos]) 
 WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) 
-ON [FG4]
+ON [PRIMARY]
 
 
 CREATE NONCLUSTERED INDEX [IX_tblAltimetry_REP_Signal_month_lat_lon] ON [dbo].[tblAltimetry_REP_Signal]
@@ -63,7 +63,7 @@ CREATE NONCLUSTERED INDEX [IX_tblAltimetry_REP_Signal_month_lat_lon] ON [dbo].[t
 )
 INCLUDE([sla],[ugosa],[vgosa],[adt],[ugos],[vgos]) 
 WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) 
-ON [FG4]
+ON [PRIMARY]
 
 
 CREATE NONCLUSTERED INDEX [IX_tblAltimetry_REP_Signal_year_lat_lon] ON [dbo].[tblAltimetry_REP_Signal]
@@ -74,4 +74,4 @@ CREATE NONCLUSTERED INDEX [IX_tblAltimetry_REP_Signal_year_lat_lon] ON [dbo].[tb
 )
 INCLUDE([sla],[ugosa],[vgosa],[adt],[ugos],[vgos]) 
 WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) 
-ON [FG4]
+ON [PRIMARY]

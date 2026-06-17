@@ -14,7 +14,7 @@ CREATE TABLE [dbo].[tblDarwin_Ocean_Color](
 	[depth] [float] NOT NULL,
 	[irradiance_reflectance_waveband_3] [float] NULL,
 	[irradiance_reflectance_waveband_7] [float] NULL
-) ON [FG1]
+) ON [PRIMARY]
 GO
 
 
@@ -40,7 +40,7 @@ INCLUDE (
 		[irradiance_reflectance_waveband_7]
 		) 
 WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) 
-ON [FG1]
+ON [PRIMARY]
 GO
 
 

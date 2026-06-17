@@ -26,8 +26,8 @@ CREATE TABLE [dbo].[tblUsers](
 GO
 
 ALTER TABLE [dbo].[tblUsers]
-ADD Is_Data_Submission_Admin bool NOT NULL
-ADD CONSTRAINT [DF_tblApi_Calls_Date] DEFAULT false
+ADD [Is_Data_Submission_Admin] [bit] NOT NULL CONSTRAINT [DF_tblUsers_Is_Data_Submission_Admin] DEFAULT (0)
+GO
 
 -- indices
 USE [Opedia]

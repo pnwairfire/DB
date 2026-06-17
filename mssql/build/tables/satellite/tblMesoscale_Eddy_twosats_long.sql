@@ -43,7 +43,7 @@ USE [Opedia]
                 [eddy_polarity]      [int]      NULL
 
 
-    ) ON [FG3]
+    ) ON [PRIMARY]
     
     USE [Opedia]
 
@@ -54,14 +54,14 @@ CREATE UNIQUE NONCLUSTERED INDEX [IX_tblMesoscale_Eddy_twosats_long_time_lat_lon
         [lat] ASC,
         [lon] ASC
     
-    )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [FG3]
+    )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
 
 CREATE NONCLUSTERED INDEX [IX_tblMesoscale_Eddy_twosats_long_track] ON [dbo].[tblMesoscale_Eddy_twosats_long]
 (
 	[track] ASC
 )
 WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) 
-ON [FG3]
+ON [PRIMARY]
 
 
 CREATE NONCLUSTERED INDEX [IX_tblMesoscale_Eddy_twosats_long_year_lat_lon] ON [dbo].[tblMesoscale_Eddy_twosats_long]
@@ -72,7 +72,7 @@ CREATE NONCLUSTERED INDEX [IX_tblMesoscale_Eddy_twosats_long_year_lat_lon] ON [d
 )
 INCLUDE([observation_number],[eddy_polarity],[amplitude],[effective_radius],[speed_average]) 
 WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) 
-ON [FG3]
+ON [PRIMARY]
 
 CREATE NONCLUSTERED INDEX [IX_tblMesoscale_Eddy_twosats_long_month_lat_lon] ON [dbo].[tblMesoscale_Eddy_twosats_long]
 (
@@ -82,7 +82,7 @@ CREATE NONCLUSTERED INDEX [IX_tblMesoscale_Eddy_twosats_long_month_lat_lon] ON [
 )
 INCLUDE([observation_number],[eddy_polarity],[amplitude],[effective_radius],[speed_average]) 
 WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) 
-ON [FG3]
+ON [PRIMARY]
 
 
 CREATE NONCLUSTERED INDEX [IX_tblMesoscale_Eddy_twosats_long_week_lat_lon] ON [dbo].[tblMesoscale_Eddy_twosats_long]
@@ -93,7 +93,7 @@ CREATE NONCLUSTERED INDEX [IX_tblMesoscale_Eddy_twosats_long_week_lat_lon] ON [d
 )
 INCLUDE([observation_number],[eddy_polarity],[amplitude],[effective_radius],[speed_average]) 
 WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) 
-ON [FG3]
+ON [PRIMARY]
 
 CREATE NONCLUSTERED INDEX [IX_tblMesoscale_Eddy_twosats_long_dayofyear_lat_lon] ON [dbo].[tblMesoscale_Eddy_twosats_long]
 (
@@ -103,4 +103,4 @@ CREATE NONCLUSTERED INDEX [IX_tblMesoscale_Eddy_twosats_long_dayofyear_lat_lon] 
 )
 INCLUDE([observation_number],[eddy_polarity],[amplitude],[effective_radius],[speed_average]) 
 WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) 
-ON [FG3]
+ON [PRIMARY]

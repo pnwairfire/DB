@@ -5,7 +5,7 @@ CREATE DATABASE [Opedia]
  CONTAINMENT = NONE
  ON  PRIMARY 
 ( NAME = N'Opedia_Data', FILENAME = N'/nvmetest/mssql/data/\Opedia_Data.mdf' , SIZE = 16382GB , MAXSIZE = UNLIMITED, FILEGROWTH = 1024000KB ), 
- FILEGROUP [FG1]  DEFAULT
+ FILEGROUP [PRIMARY]  DEFAULT
 ( NAME = N'Opedia_FG1', FILENAME = N'/nvmetest/mssql/data/Opedia_FG1.ndf' , SIZE = 16381GB , MAXSIZE = UNLIMITED, FILEGROWTH = 1024000KB )
  LOG ON 
 ( NAME = N'Opedia_Log', FILENAME = N'/nvmetest/mssql/log/\Opedia_Log.ldf' , SIZE = 1536000KB , MAXSIZE = 2048GB , FILEGROWTH = 204800KB )
