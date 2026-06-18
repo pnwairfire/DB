@@ -29,12 +29,21 @@ run_scripts() {
     echo "Running scripts in $dir..."
     find "$dir" -maxdepth 2 -name "*.sql" | sort | while read -r file; do
         echo "Running $file..."
-        /opt/mssql-tools/bin/sqlcmd -S localhost -U sa -P "$MSSQL_SA_PASSWORD" -i "$file"
+        /opt/mssql-tools/bin/sqlcmd -S localhost -U sa -P "$MSSQL_SA_PASSWORD" -d Opedia -i "$file"
     done
 }
 
 # Run scripts in order
-# Tables (core first)
+# Pass 1: Create all tables (some foreign key constraints may fail on first pass)
+echo "Starting Pass 1 of table scripts..."
+run_scripts "/usr/src/app/build/tables/core"
+run_scripts "/usr/src/app/build/tables/api"
+run_scripts "/usr/src/app/build/tables/model"
+run_scripts "/usr/src/app/build/tables/observation"
+run_scripts "/usr/src/app/build/tables/satellite"
+
+# Pass 2: Re-run tables to resolve foreign key constraints
+echo "Starting Pass 2 of table scripts to resolve foreign key constraints..."
 run_scripts "/usr/src/app/build/tables/core"
 run_scripts "/usr/src/app/build/tables/api"
 run_scripts "/usr/src/app/build/tables/model"

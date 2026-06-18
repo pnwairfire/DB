@@ -7,6 +7,12 @@ BEGIN
 END
 GO
 
+IF NOT EXISTS (SELECT name FROM sys.databases WHERE name = N'Opedia_Sandbox')
+BEGIN
+    CREATE DATABASE [Opedia_Sandbox]
+END
+GO
+
 ALTER DATABASE [Opedia] SET COMPATIBILITY_LEVEL = 140
 GO
 
