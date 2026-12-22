@@ -21,7 +21,7 @@ CREATE TABLE [dbo].[tblAloha_Deep_Trap_Omics](
 	[sra_run] [nchar](50) NULL,
 	[sra_bioproject] [nchar](50) NULL,
 	[sequence_type] [nchar](50) NULL,
-	[sequencing_method] [nchar](5d0) NULL
+	[sequencing_method] [nchar](50) NULL
 
 
 ) ON [PRIMARY]

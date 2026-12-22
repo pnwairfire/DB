@@ -12,7 +12,7 @@ CREATE TABLE [dbo].[tblMGL1704_Gradients2_Nutrients](
 	[lat] [float] NOT NULL,
 	[lon] [float] NOT NULL,
 	[depth] [float] NOT NULL,
-	[Station] [nchar](50) NULL
+	[Station] [nchar](50) NULL,
 	[Cast] [smallint] NULL,
 	[RosPos] [smallint] NULL,
 	[SiO4] [float] NULL,

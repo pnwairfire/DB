@@ -34,7 +34,7 @@ CREATE TABLE [dbo].[tblHOT_BATS_Prochlorococcus_Abundance](
   [Pro_eNATL_abundance_quality] [float] NULL,
   [Pro_eSS120_abundance_quality] [float] NULL,
   [Pro_total_ecotype_abundance] [float] NULL,
-  [Pro_total_ecotype_abundance_quality[float] NULL
+  [Pro_total_ecotype_abundance_quality] [float] NULL
 
 ) ON [PRIMARY]
 GO
