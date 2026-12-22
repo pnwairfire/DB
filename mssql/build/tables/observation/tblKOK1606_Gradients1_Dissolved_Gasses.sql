@@ -12,7 +12,7 @@ CREATE TABLE [dbo].[tblKOK1606_Gradients1_Dissolved_Gasses](
 	[lat] [float] NOT NULL,
 	[lon] [float] NOT NULL,
 	[depth] [float] NOT NULL,
-	[Station] [nchar](50) NULL
+	[Station] [nchar](50) NULL,
 	[Cast] [smallint] NULL,
 	[RosPos] [smallint] NULL,
 	[CH4] [float] NULL,

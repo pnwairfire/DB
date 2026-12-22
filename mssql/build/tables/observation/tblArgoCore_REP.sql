@@ -8,7 +8,7 @@ GO
 SET QUOTED_IDENTIFIER ON
 GO
 
-CREATE TABLE [dbo].[tblArgoCore_REP_update](
+CREATE TABLE [dbo].[tblArgoCore_REP](
 [time]                  [datetime] NOT NULL,
 [lat]                   [float] NOT NULL,
 [lon]                   [float] NOT NULL,

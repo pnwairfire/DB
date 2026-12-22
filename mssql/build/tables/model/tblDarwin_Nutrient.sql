@@ -31,7 +31,7 @@ GO
 USE [Opedia]
 GO
 
-CREATE UNIQUE NONCLUSTERED INDEX [IX_tblDarwin_Nutrient_3day_time_lat_lon_depth] ON [dbo].[tblDarwin_Nutrient_3day]
+CREATE UNIQUE NONCLUSTERED INDEX [IX_tblDarwin_Nutrient_time_lat_lon_depth] ON [dbo].[tblDarwin_Nutrient]
 (
 	[time] ASC,
 	[lat] ASC,
